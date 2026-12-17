@@ -1,4 +1,4 @@
-# Together AI
+# Together AI (together-ai)
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,202 +66,339 @@
 
 Together AI is an AI acceleration cloud delivering fast, scalable, and reliable generative-AI infrastructure. The Together API serves open-source and proprietary foundation models for chat, embeddings, vision, audio, image and video generation, fine-tuning, code execution, and dedicated GPU compute.
 
-**Areas:** Artificial Intelligence · LLM · Inference · Foundation Models · GPU · Open Source AI
+**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/together-ai/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/together-ai/refs/heads/main/apis.yml)
 
-## Together AI on APIs.io
+## Tags
 
-Everything profiled for Together AI is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/together-ai/](https://apis.io/providers/together-ai/)** — or go straight to one of the APIs or properties below.
+- AI
+- LLM
+- Inference
+- Foundation Models
+- GPU
+- Open Source AI
 
-### APIs (28)
+## Timestamps
 
-- [Together AI Audio API](https://apis.io/apis/together-ai/together-ai-audio-api/) — The Audio API from Together AI — 5 operation(s) for audio.
-- [Together AI Batches API](https://apis.io/apis/together-ai/together-ai-batches-api/) — The Batches API from Together AI — 3 operation(s) for batches.
-- [Together AI Code Interpreter API](https://apis.io/apis/together-ai/together-ai-code-interpreter-api/) — The Code Interpreter API from Together AI — 2 operation(s) for code interpreter.
-- [Together AI Completion API](https://apis.io/apis/together-ai/together-ai-completion-api/) — The Completion API from Together AI — 1 operation(s) for completion.
-- [Together AI Compute API](https://apis.io/apis/together-ai/together-ai-compute-api/) — The Compute API from Together AI — 6 operation(s) for compute.
-- [Together AI Deployments API](https://apis.io/apis/together-ai/together-ai-deployments-api/) — The Deployments API from Together AI — 3 operation(s) for deployments.
-- [Together AI DeploymentsStorage API](https://apis.io/apis/together-ai/together-ai-deploymentsstorage-api/) — The DeploymentsStorage API from Together AI — 1 operation(s) for deploymentsstorage.
-- [Together AI DeploymentsVolumes API](https://apis.io/apis/together-ai/together-ai-deploymentsvolumes-api/) — The DeploymentsVolumes API from Together AI — 1 operation(s) for deploymentsvolumes.
-- [Together AI Embeddings API](https://apis.io/apis/together-ai/together-ai-embeddings-api/) — The Embeddings API from Together AI — 1 operation(s) for embeddings.
-- [Together AI Endpoints API](https://apis.io/apis/together-ai/together-ai-endpoints-api/) — The Endpoints API from Together AI — 3 operation(s) for endpoints.
-- [Together AI Evaluation API](https://apis.io/apis/together-ai/together-ai-evaluation-api/) — The evaluation API from Together AI — 4 operation(s) for evaluation.
-- [Together AI Files API](https://apis.io/apis/together-ai/together-ai-files-api/) — The Files API from Together AI — 4 operation(s) for files.
-- [Together AI Fine-tuning API](https://apis.io/apis/together-ai/together-ai-fine-tuning-api/) — The Fine-tuning API from Together AI — 10 operation(s) for fine-tuning.
-- [Together AI GPUClusterService API](https://apis.io/apis/together-ai/together-ai-gpuclusterservice-api/) — The GPUClusterService API from Together AI — 5 operation(s) for gpuclusterservice.
-- [Together AI Hardware API](https://apis.io/apis/together-ai/together-ai-hardware-api/) — The Hardware API from Together AI — 1 operation(s) for hardware.
-- [Together AI Images API](https://apis.io/apis/together-ai/together-ai-images-api/) — The Images API from Together AI — 1 operation(s) for images.
-- [Together AI Jobs API](https://apis.io/apis/together-ai/together-ai-jobs-api/) — The Jobs API from Together AI — 2 operation(s) for jobs.
-- [Together AI Models API](https://apis.io/apis/together-ai/together-ai-models-api/) — The Models API from Together AI — 1 operation(s) for models.
-- [Together AI Queue API](https://apis.io/apis/together-ai/together-ai-queue-api/) — The Queue API from Together AI — 4 operation(s) for queue.
-- [Together AI RegionService API](https://apis.io/apis/together-ai/together-ai-regionservice-api/) — The RegionService API from Together AI — 2 operation(s) for regionservice.
-- [Together AI Rerank API](https://apis.io/apis/together-ai/together-ai-rerank-api/) — The Rerank API from Together AI — 1 operation(s) for rerank.
-- [Together AI RL API](https://apis.io/apis/together-ai/together-ai-rl-api/) — The RL API from Together AI — 14 operation(s) for rl.
-- [Together AI Secrets API](https://apis.io/apis/together-ai/together-ai-secrets-api/) — The Secrets API from Together AI — 2 operation(s) for secrets.
-- [Together AI SharedVolumeService API](https://apis.io/apis/together-ai/together-ai-sharedvolumeservice-api/) — The SharedVolumeService API from Together AI — 5 operation(s) for sharedvolumeservice.
-- [Together AI Video API](https://apis.io/apis/together-ai/together-ai-video-api/) — The Video API from Together AI — 2 operation(s) for video.
-- [Together AI Voices API](https://apis.io/apis/together-ai/together-ai-voices-api/) — The Voices API from Together AI — 1 operation(s) for voices.
-- [Together AI Volumes API](https://apis.io/apis/together-ai/together-ai-volumes-api/) — The Volumes API from Together AI — 1 operation(s) for volumes.
-- [Together AI Chat Completions API](https://apis.io/apis/together-ai/together-ai-chat-completions-api/) — The Chat Completions API from Together AI — 1 operation(s) for chat completions.
+- **Created:** 2026-05-08
+- **Modified:** 2026-05-29
 
-### Published properties
+## APIs
 
-Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+### Together Chat Completions API
 
-#### AsyncAPI (1)
+OpenAI-compatible chat completions across hundreds of open-source and proprietary models including Llama, Qwen, DeepSeek, GLM, Kimi, and Mistral families with streaming, tool use, and structured outputs.
 
-Event-driven and webhook contracts.
+- **Human URL:** [https://docs.together.ai/reference/chat-completions](https://docs.together.ai/reference/chat-completions)
+- **Base URL:** `https://api.together.ai/v1`
 
-- [Together AI Streaming Inference API](https://apis.io/asyncapis/together-ai/together-ai-asyncapi/)
+#### Tags
 
-#### Event channels (3)
+- Chat
+- Completions
+- LLM
 
-Individual events and webhooks the provider emits.
+#### Properties
 
-- [/audio/speech](https://apis.io/channels/together-ai/audio-speech/)
-- [/chat/completions](https://apis.io/channels/together-ai/chat-completions/)
-- [/completions](https://apis.io/channels/together-ai/completions/)
+- [Documentation](https://docs.together.ai/docs/chat-overview)
+- [API Reference](https://docs.together.ai/reference/chat-completions)
+- [OpenAPI](openapi/together-ai-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
+- [Postman Collection](collections/together-ai.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
+- [Open Collection](collections/together-ai.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+- [AsyncAPI](asyncapi/together-ai-asyncapi.yml) — [AsyncAPI Specification](https://www.asyncapi.com/docs/reference/specification/latest)
 
-#### GraphQL (1)
+### Together Completions API
 
-GraphQL schemas.
+Legacy text-completion endpoint for non-chat models, OpenAI-compatible.
 
-- [Moved to /providers/together-ai/](https://apis.io/graphqls/together-ai/together-ai-graphql/)
+- **Human URL:** [https://docs.together.ai/reference/completions](https://docs.together.ai/reference/completions)
+- **Base URL:** `https://api.together.ai/v1`
 
-#### MCP servers (1)
+#### Tags
 
-Model Context Protocol servers that expose the API to agents.
+- Completions
+- LLM
 
-- [together-ai](https://apis.io/servers/together-ai/together-ai/)
+#### Properties
 
-#### Agentic access (1)
+- [API Reference](https://docs.together.ai/reference/completions)
+- [OpenAPI](openapi/together-ai-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
+- [Postman Collection](collections/together-ai.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
+- [Open Collection](collections/together-ai.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+- [AsyncAPI](asyncapi/together-ai-asyncapi.yml) — [AsyncAPI Specification](https://www.asyncapi.com/docs/reference/specification/latest)
 
-Which operations an agent can call, which act, and which need a human in the loop.
+### Together Embeddings API
 
-- [Together Ai Agentic Access](https://apis.io/agentic-access/together-ai/together-ai-agentic-access/)
+Generates dense vector embeddings (e.g., multilingual-e5-large-instruct, BGE) for retrieval, RAG, and semantic-search workflows.
 
-#### Collections (31)
+- **Human URL:** [https://docs.together.ai/docs/embeddings-overview](https://docs.together.ai/docs/embeddings-overview)
+- **Base URL:** `https://api.together.ai/v1`
 
-Postman and Open Collection request collections.
+#### Tags
 
-- [Together APIs](https://apis.io/collections/together-ai/open-together-ai/)
-- [remediation.proto Audio API](https://apis.io/collections/together-ai/open-together-ai-audio-api/)
-- [remediation.proto Audio Batches API](https://apis.io/collections/together-ai/open-together-ai-batches-api/)
-- [remediation.proto Audio Chat API](https://apis.io/collections/together-ai/open-together-ai-chat-api/)
-- [remediation.proto](https://apis.io/collections/together-ai/open-together-ai-clusters-remediation/)
-- [remediation.proto Audio Code Interpreter API](https://apis.io/collections/together-ai/open-together-ai-code-interpreter-api/)
-- [remediation.proto Audio Completion API](https://apis.io/collections/together-ai/open-together-ai-completion-api/)
-- [remediation.proto Audio Compute API](https://apis.io/collections/together-ai/open-together-ai-compute-api/)
-- [remediation.proto Audio Deployments API](https://apis.io/collections/together-ai/open-together-ai-deployments-api/)
-- [remediation.proto Audio DeploymentsStorage API](https://apis.io/collections/together-ai/open-together-ai-deploymentsstorage-api/)
-- [remediation.proto Audio DeploymentsVolumes API](https://apis.io/collections/together-ai/open-together-ai-deploymentsvolumes-api/)
-- [remediation.proto Audio Embeddings API](https://apis.io/collections/together-ai/open-together-ai-embeddings-api/)
-- [remediation.proto Audio Endpoints API](https://apis.io/collections/together-ai/open-together-ai-endpoints-api/)
-- [remediation.proto Audio evaluation API](https://apis.io/collections/together-ai/open-together-ai-evaluation-api/)
-- [remediation.proto Audio Files API](https://apis.io/collections/together-ai/open-together-ai-files-api/)
-- [remediation.proto Audio Fine-tuning API](https://apis.io/collections/together-ai/open-together-ai-fine-tuning-api/)
-- [remediation.proto Audio GPUClusterService API](https://apis.io/collections/together-ai/open-together-ai-gpuclusterservice-api/)
-- [remediation.proto Audio Hardware API](https://apis.io/collections/together-ai/open-together-ai-hardware-api/)
-- [remediation.proto Audio Images API](https://apis.io/collections/together-ai/open-together-ai-images-api/)
-- [remediation.proto Audio Jobs API](https://apis.io/collections/together-ai/open-together-ai-jobs-api/)
-- [remediation.proto Audio Models API](https://apis.io/collections/together-ai/open-together-ai-models-api/)
-- [remediation.proto Audio Queue API](https://apis.io/collections/together-ai/open-together-ai-queue-api/)
-- [remediation.proto Audio RegionService API](https://apis.io/collections/together-ai/open-together-ai-regionservice-api/)
-- [remediation.proto Audio Rerank API](https://apis.io/collections/together-ai/open-together-ai-rerank-api/)
-- [remediation.proto Audio RL API](https://apis.io/collections/together-ai/open-together-ai-rl-api/)
-- …and 6 more published on APIs.io
+- Embeddings
+- Vector
+- Retrieval
 
-#### Governance rules (1)
+#### Properties
 
-Spectral rulesets for the provider's contracts.
+- [Documentation](https://docs.together.ai/docs/embeddings-overview)
+- [API Reference](https://docs.together.ai/reference/embeddings)
+- [OpenAPI](openapi/together-ai-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
+- [Postman Collection](collections/together-ai.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
+- [Open Collection](collections/together-ai.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
 
-- [Together AI — asyncapi rules](https://apis.io/rules/together-ai/together-ai-asyncapi-spectral-rules/)
+### Together Rerank API
 
-#### Security (3)
+Reranks candidate passages against a query using cross-encoder models for higher-quality retrieval and RAG.
 
-Authentication, trust centre, and vulnerability disclosure.
+- **Human URL:** [https://docs.together.ai/docs/rerank-overview](https://docs.together.ai/docs/rerank-overview)
+- **Base URL:** `https://api.together.ai/v1`
 
-- [Together Ai Authentication](https://apis.io/security/together-ai/together-ai-authentication/)
-- [Together Ai Domain Security](https://apis.io/security/together-ai/together-ai-domain-security/)
-- [Together Ai Vulnerability Disclosure](https://apis.io/security/together-ai/together-ai-vulnerability-disclosure/)
+#### Tags
 
-#### Plans and pricing (1)
+- Rerank
+- Retrieval
+- RAG
 
-Published plans, tiers and prices.
+#### Properties
 
-- [Together Ai Plans Pricing](https://apis.io/plans/together-ai/together-ai-plans-pricing/)
+- [Documentation](https://docs.together.ai/docs/rerank-overview)
+- [OpenAPI](openapi/together-ai-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
+- [Postman Collection](collections/together-ai.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
+- [Open Collection](collections/together-ai.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
 
-#### Rate limits (1)
+### Together Images API
 
-Published request limits.
+Text-to-image generation across FLUX.1, FLUX.2, Nano Banana Pro, Stable Diffusion, and Dreamshaper model families.
 
-- [Together Ai Rate Limits](https://apis.io/rate-limits/together-ai/together-ai-rate-limits/)
+- **Human URL:** [https://docs.together.ai/docs/images-overview](https://docs.together.ai/docs/images-overview)
+- **Base URL:** `https://api.together.ai/v1`
 
-#### FinOps (1)
+#### Tags
 
-What the API costs to run, by operation.
+- Images
+- Generation
+- Diffusion
 
-- [Together Ai Finops](https://apis.io/finops/together-ai/together-ai-finops/)
+#### Properties
 
-## Where to find this API
+- [Documentation](https://docs.together.ai/docs/images-overview)
+- [API Reference](https://docs.together.ai/reference/images-generations)
+- [OpenAPI](openapi/together-ai-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
+- [Postman Collection](collections/together-ai.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
+- [Open Collection](collections/together-ai.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
 
-Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+### Together Video API
 
+Text-to-video and image-to-video generation across multiple quality and duration tiers.
+
+- **Human URL:** [https://docs.together.ai/docs/video-overview](https://docs.together.ai/docs/video-overview)
+- **Base URL:** `https://api.together.ai/v1`
+
+#### Tags
+
+- Video
+- Generation
+- Multimodal
+
+#### Properties
+
+- [Documentation](https://docs.together.ai/docs/video-overview)
+- [OpenAPI](openapi/together-ai-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
+- [Postman Collection](collections/together-ai.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
+- [Open Collection](collections/together-ai.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+
+### Together Audio API
+
+Text-to-speech (MiniMax Speech, Cartesia Sonic, Kokoro, Orpheus) with sub-250ms latency, and speech-to-text (Whisper Large v3, Parakeet) with 40+ language support.
+
+- **Human URL:** [https://docs.together.ai/docs/audio-overview](https://docs.together.ai/docs/audio-overview)
+- **Base URL:** `https://api.together.ai/v1`
+
+#### Tags
+
+- Audio
+- Speech
+- TTS
+- STT
+
+#### Properties
+
+- [Documentation](https://docs.together.ai/docs/audio-overview)
+- [OpenAPI](openapi/together-ai-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
+- [Postman Collection](collections/together-ai.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
+- [Open Collection](collections/together-ai.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+- [AsyncAPI](asyncapi/together-ai-asyncapi.yml) — [AsyncAPI Specification](https://www.asyncapi.com/docs/reference/specification/latest)
+
+### Together Vision API
+
+Multimodal vision and document understanding using models such as Qwen 3.5 (397B and 9B) and Kimi K2.5.
+
+- **Human URL:** [https://docs.together.ai/docs/vision-overview](https://docs.together.ai/docs/vision-overview)
+- **Base URL:** `https://api.together.ai/v1`
+
+#### Tags
+
+- Vision
+- Multimodal
+- Documents
+
+#### Properties
+
+- [Documentation](https://docs.together.ai/docs/vision-overview)
+- [OpenAPI](openapi/together-ai-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
+- [Postman Collection](collections/together-ai.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
+- [Open Collection](collections/together-ai.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+
+### Together Fine-Tuning API
+
+Supervised fine-tuning (LoRA and full) and DPO across the Together model catalog with managed training jobs and one-click deployment.
+
+- **Human URL:** [https://docs.together.ai/docs/fine-tuning-overview](https://docs.together.ai/docs/fine-tuning-overview)
+- **Base URL:** `https://api.together.ai/v1`
+
+#### Tags
+
+- Fine-Tuning
+- LoRA
+- Training
+
+#### Properties
+
+- [Documentation](https://docs.together.ai/docs/fine-tuning-overview)
+- [API Reference](https://docs.together.ai/reference/fine-tunes-create)
+- [OpenAPI](openapi/together-ai-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
+- [Postman Collection](collections/together-ai.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
+- [Open Collection](collections/together-ai.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+
+### Together Files API
+
+Upload, list, retrieve, and delete training datasets and batch input files.
+
+- **Human URL:** [https://docs.together.ai/reference/files](https://docs.together.ai/reference/files)
+- **Base URL:** `https://api.together.ai/v1`
+
+#### Tags
+
+- Files
+- Storage
+
+#### Properties
+
+- [API Reference](https://docs.together.ai/reference/files)
+- [OpenAPI](openapi/together-ai-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
+- [Postman Collection](collections/together-ai.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
+- [Open Collection](collections/together-ai.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+
+### Together Models API
+
+Lists hundreds of available models with metadata, capabilities, context window, and pricing.
+
+- **Human URL:** [https://docs.together.ai/reference/models](https://docs.together.ai/reference/models)
+- **Base URL:** `https://api.together.ai/v1`
+
+#### Tags
+
+- Models
+- Catalog
+
+#### Properties
+
+- [API Reference](https://docs.together.ai/reference/models)
+- [OpenAPI](openapi/together-ai-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
+- [Postman Collection](collections/together-ai.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
+- [Open Collection](collections/together-ai.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+
+### Together Batch API
+
+Asynchronous batch inference with up to 50% discount over synchronous rates; fetch results when complete.
+
+- **Human URL:** [https://docs.together.ai/docs/batch-overview](https://docs.together.ai/docs/batch-overview)
+- **Base URL:** `https://api.together.ai/v1`
+
+#### Tags
+
+- Batch
+- Async
+
+#### Properties
+
+- [Documentation](https://docs.together.ai/docs/batch-overview)
+- [OpenAPI](openapi/together-ai-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
+- [Postman Collection](collections/together-ai.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
+- [Open Collection](collections/together-ai.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+
+### Together Code Interpreter API
+
+Sandboxed Python execution alongside model calls for tool-using agents and code workflows.
+
+- **Human URL:** [https://docs.together.ai/docs/code-interpreter-overview](https://docs.together.ai/docs/code-interpreter-overview)
+- **Base URL:** `https://api.together.ai/v1`
+
+#### Tags
+
+- Code
+- Execution
+- Sandbox
+
+#### Properties
+
+- [Documentation](https://docs.together.ai/docs/code-interpreter-overview)
+- [OpenAPI](openapi/together-ai-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
+- [Postman Collection](collections/together-ai.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
+- [Open Collection](collections/together-ai.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+
+### Together Evaluations API
+
+LLM-as-judge evaluations with automated scoring and reports for model comparisons.
+
+- **Human URL:** [https://docs.together.ai/docs/evaluations-overview](https://docs.together.ai/docs/evaluations-overview)
+- **Base URL:** `https://api.together.ai/v1`
+
+#### Tags
+
+- Evaluations
+- Quality
+
+#### Properties
+
+- [Documentation](https://docs.together.ai/docs/evaluations-overview)
+- [OpenAPI](openapi/together-ai-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
+- [Postman Collection](collections/together-ai.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
+- [Open Collection](collections/together-ai.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+
+### Together Dedicated Endpoints API
+
+Provision and manage dedicated GPU-backed inference endpoints (H100, B200) with hourly billing for predictable performance and isolation.
+
+- **Human URL:** [https://docs.together.ai/docs/dedicated-endpoints-overview](https://docs.together.ai/docs/dedicated-endpoints-overview)
+- **Base URL:** `https://api.together.ai/v1`
+
+#### Tags
+
+- Dedicated
+- Endpoints
+- Deployment
+
+#### Properties
+
+- [Documentation](https://docs.together.ai/docs/dedicated-endpoints-overview)
+- [OpenAPI](openapi/together-ai-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
+- [Postman Collection](collections/together-ai.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
+- [Open Collection](collections/together-ai.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+
+## Common Properties
+
+- [GitHub Organization](https://github.com/togethercomputer)
+- [LinkedIn](https://www.linkedin.com/company/togethercomputer)
 - [Website](https://www.together.ai/)
 - [Documentation](https://docs.together.ai/)
-- [Blog](https://www.together.ai/blog/rss.xml)
-- [GitHub](https://github.com/togethercomputer)
+- [Plans](plans/together-ai-plans-pricing.yml)
+- [Rate Limits](rate-limits/together-ai-rate-limits.yml)
+- [Fin Ops](finops/together-ai-finops.yml)
+- [L L Ms Txt](https://docs.together.ai/llms.txt)
 
-## API Evangelist rating
+## Maintainers
 
-**Kin Score 34.6** — thin · rubric 0.25.0 · scored 2026-10-23
-
-| Facet | Score |
-|---|---|
-| Discoverability | 80.0 |
-| Contract quality | 62.7 |
-| Contract governance | 11.4 |
-| Operational transparency | 21.1 |
-| Developer ergonomics | 31.0 |
-| Access clarity | 7.9 |
-
-**Agent readiness 38.0** — agent-ready
-
-| Agent-readiness dimension | Result |
-|---|---|
-| Spec Presence | yes |
-| Agentic Access | derived (partial credit) |
-| Reversibility Documented | verified |
-| MCP Server | verified |
-| Auth Clarity | bearer (partial credit) |
-| Idempotency | — |
-| Error Semantics | verified |
-| OpenAPI Examples | partial |
-| Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | derived (partial credit) |
-| Agent Skills | — |
-| Well Known Catalog | — |
-| Consent Identity | — |
-| Agent Card | — |
-| Dry Run Mode | — |
-| Delegated Identity | — |
-| Protected Resource Metadata | — |
-| Dynamic Client Registration | — |
-| Agentic Commerce | — |
-| Pagination Ratio | — |
-| Operation Distinctiveness | — |
-
-**Regulatory alignment 16.4** — AI & Biometrics
-
-The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/together-ai/](https://apis.io/providers/together-ai/).
-
-## How this profile is made
-
-API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
-
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Together AI: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
-
-## Open an issue
-
-- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/together-ai/issues/new).
-- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
-- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
+**FN:** Kin Lane
+**Email:** kin@apievangelist.com
